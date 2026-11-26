@@ -1,0 +1,12 @@
+{
+  "endpoint": "transactions",
+  "fields": {
+    "title": "String",
+    "amount": "Number",
+    "type": "String",
+    "category": "String",
+    "date": "String (YYYY-MM-DD)",
+    "note": "String"
+  },
+  "note": "MockAPI.io automatically generates the id field. Disable random seed or seed only valid income/expense records."
+}

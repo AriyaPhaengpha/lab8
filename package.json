@@ -1,0 +1,26 @@
+{
+  "name": "personal-expense-tracker-lab8",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:frontend": "vite --host 127.0.0.1",
+    "api": "node mock-api/server.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:api": "node --test test/mock-api.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "vue": "^3.5.18",
+    "vue-router": "^4.5.1",
+    "pinia": "^3.0.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.1.3"
+  }
+}
